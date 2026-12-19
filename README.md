@@ -4,7 +4,8 @@ From raw examples to a fine-tuned model you've actually tested.
 
 Most of the work in fine-tuning isn't the training run. It's getting the
 examples right, keeping the test honest, and knowing whether the new model is
-really better. `ftk` does those parts:
+really better. `ftk` does those parts. Why we built it, and what the report
+catches, is on our blog: [finetune-kit: test a tuned model before you trust it](https://digitspace.ai/blog/finetune-kit).
 
 ![Six steps: ftk check, clean, split, train, answer and compare](assets/pipeline.svg)
 
