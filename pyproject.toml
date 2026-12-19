@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finetune-kit"
+version = "0.1.0"
+description = "From raw examples to a fine-tuned model you've tested: check, clean, split, train a LoRA, compare."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [{ name = "DigitSpace", email = "hello@digitspace.ai" }]
+keywords = ["fine-tuning", "lora", "llm", "evaluation", "dataset", "pii"]
+classifiers = [
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+train = ["torch>=2.3", "transformers>=4.51", "datasets>=3.0", "peft>=0.15", "trl>=0.19", "accelerate>=1.0"]
+qlora = ["finetune-kit[train]", "bitsandbytes>=0.45"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+ftk = "finetune_kit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/digitspaceai/finetune-kit"
+Guide = "https://digitspace.ai/learn/how-to-fine-tune"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

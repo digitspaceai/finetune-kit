@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+.env
+# outputs of the example walkthrough
+examples/service-tickets/clean.jsonl
+examples/service-tickets/splits/
+examples/service-tickets/report.md
+examples/service-tickets/review*.csv
+examples/service-tickets/review-key.json
+# training output
+adapter/

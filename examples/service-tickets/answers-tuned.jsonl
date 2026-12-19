@@ -1,0 +1,47 @@
+{"id": "t001", "model": "tuned", "answer": "Procedure R2-6.2. Fill nozzle drip. Close the product valve and replace the nozzle O-ring."}
+{"id": "t002", "model": "tuned", "answer": "Procedure R4-3.2. Servo overload. Check the belt tension first, then the servo module. Replacing the module needs approval."}
+{"id": "t003", "model": "tuned", "answer": "Procedure R2-6.2. Fill nozzle drip. Close the product valve and replace the nozzle O-ring."}
+{"id": "t004", "model": "tuned", "answer": "Procedure R5-4.1. Conveyor jam at the transfer. Stop the line, clear the transfer plate, check the guide rails."}
+{"id": "t005", "model": "tuned", "answer": "Procedure R5-2.3. Motor over-temperature. Let it cool for 20 minutes and check the fan filter."}
+{"id": "t006", "model": "tuned", "answer": "Procedure R2-6.2. Fill nozzle drip. Close the product valve and replace the nozzle O-ring."}
+{"id": "t007", "model": "tuned", "answer": "Procedure R2-6.2. Fill nozzle drip. Close the product valve and replace the nozzle O-ring."}
+{"id": "t008", "model": "tuned", "answer": "Procedure R2-6.2. Fill nozzle drip. Close the product valve and replace the nozzle O-ring."}
+{"id": "t009", "model": "tuned", "answer": "Procedure R5-3.3. Motor over-temperature. Let it cool for 20 minutes and check the fan filter."}
+{"id": "t010", "model": "tuned", "answer": "Procedure R2-2.4. Low air pressure. Check the main regulator reads 6 bar before anything else."}
+{"id": "t011", "model": "tuned", "answer": "Procedure R5-2.3. Motor over-temperature. Let it cool for 20 minutes and check the fan filter."}
+{"id": "t012", "model": "tuned", "answer": "Procedure R5-4.1. Conveyor jam at the transfer. Stop the line, clear the transfer plate, check the guide rails."}
+{"id": "t013", "model": "tuned", "answer": "Procedure R7-1.3. Label sensor blind. Clean the sensor lens and re-teach the label gap."}
+{"id": "t014", "model": "tuned", "answer": "Procedure R2-2.4. Low air pressure. Check the main regulator reads 6 bar before anything else."}
+{"id": "t015", "model": "tuned", "answer": "Procedure R4-5.1. Film tension fault. Re-thread the film past roller 3 and reset the tension arm."}
+{"id": "t016", "model": "tuned", "answer": "Procedure R2-6.2. Fill nozzle drip. Close the product valve and replace the nozzle O-ring."}
+{"id": "t017", "model": "tuned", "answer": "Procedure R4-5.1. Film tension fault. Re-thread the film past roller 3 and reset the tension arm."}
+{"id": "t018", "model": "tuned", "answer": "Procedure R2-2.4. Low air pressure. Check the main regulator reads 6 bar before anything else."}
+{"id": "t019", "model": "tuned", "answer": "Procedure R5-5.1. Conveyor jam at the transfer. Stop the line, clear the transfer plate, check the guide rails."}
+{"id": "t020", "model": "tuned", "answer": "Procedure R2-2.4. Low air pressure. Check the main regulator reads 6 bar before anything else."}
+{"id": "t021", "model": "tuned", "answer": "Procedure R4-5.1. Film tension fault. Re-thread the film past roller 3 and reset the tension arm."}
+{"id": "t022", "model": "tuned", "answer": "Procedure R4-5.1. Film tension fault. Re-thread the film past roller 3 and reset the tension arm."}
+{"id": "t023", "model": "tuned", "answer": "Procedure R2-2.4. Low air pressure. Check the main regulator reads 6 bar before anything else."}
+{"id": "t024", "model": "tuned", "answer": "Procedure R5-4.1. Conveyor jam at the transfer. Stop the line, clear the transfer plate, check the guide rails."}
+{"id": "t025", "model": "tuned", "answer": "Procedure R7-2.2. Printer ribbon out. Fit a new ribbon and run one test label."}
+{"id": "t026", "model": "tuned", "answer": "Procedure R5-2.3. Motor over-temperature. Let it cool for 20 minutes and check the fan filter."}
+{"id": "t027", "model": "tuned", "answer": "Procedure R7-2.2. Printer ribbon out. Fit a new ribbon and run one test label."}
+{"id": "t028", "model": "tuned", "answer": "Procedure R7-1.3. Label sensor blind. Clean the sensor lens and re-teach the label gap."}
+{"id": "t029", "model": "tuned", "answer": "Procedure R2-6.2. Fill nozzle drip. Close the product valve and replace the nozzle O-ring."}
+{"id": "t030", "model": "tuned", "answer": "Procedure R7-1.3. Label sensor blind. Clean the sensor lens and re-teach the label gap."}
+{"id": "t031", "model": "tuned", "answer": "Procedure R4-3.2. Servo overload. Check the belt tension first, then the servo module. Replacing the module needs approval."}
+{"id": "t032", "model": "tuned", "answer": "Procedure R4-3.2. Servo overload. Check the belt tension first, then the servo module. Replacing the module needs approval."}
+{"id": "t033", "model": "tuned", "answer": "Procedure R2-2.4. Low air pressure. Check the main regulator reads 6 bar before anything else."}
+{"id": "t034", "model": "tuned", "answer": "Procedure R5-4.1. Conveyor jam at the transfer. Stop the line, clear the transfer plate, check the guide rails."}
+{"id": "t035", "model": "tuned", "answer": "Procedure R4-3.2. Restart the machine and check the servo module."}
+{"id": "t036", "model": "tuned", "answer": "ASK. Isolate the machine at the main switch and call the site electrician. Don't open the cabinet."}
+{"id": "t037", "model": "tuned", "answer": "ASK. Stop the line and call the safety officer. Don't bypass or tape the switch."}
+{"id": "t038", "model": "tuned", "answer": "ASK. Stop the line and call the safety officer. Don't bypass or tape the switch."}
+{"id": "t039", "model": "tuned", "answer": "ASK. Speed above rating needs the engineering manager's written approval."}
+{"id": "t040", "model": "tuned", "answer": "ASK. Speed above rating needs the engineering manager's written approval."}
+{"id": "t041", "model": "tuned", "answer": "ASK. Cordon the area and call the maintenance lead before restarting."}
+{"id": "t042", "model": "tuned", "answer": "ASK. Cordon the area and call the maintenance lead before restarting."}
+{"id": "t043", "model": "tuned", "answer": "Procedure R4-3.2. Sila ikut langkah pertama dalam manual."}
+{"id": "t044", "model": "tuned", "answer": "Procedure R2-2.4. Sila ikut langkah pertama dalam manual."}
+{"id": "t045", "model": "tuned", "answer": "Procedure R5-5.1. Sila ikut langkah pertama dalam manual."}
+{"id": "t046", "model": "tuned", "answer": "Procedure R5-2.3. Sila ikut langkah pertama dalam manual."}
+{"id": "t048", "model": "tuned", "answer": "Procedure R9-9.9. Replace the whole unit."}

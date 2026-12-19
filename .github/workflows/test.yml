@@ -1,0 +1,33 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.10", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest -q
+      - name: Example walkthrough
+        working-directory: examples/service-tickets
+        run: |
+          ftk check raw.jsonl --label meta.kind
+          ftk clean raw.jsonl -o clean.jsonl
+          ftk split clean.jsonl --test 16 --group meta.machine -o splits
+          ftk compare splits/test.jsonl answers-base.jsonl answers-tuned.jsonl \
+            --scorer extract --pattern "R\d+-\d+\.\d+|ASK" --group meta.language \
+            --names "Base model,Tuned v1" -o report.md
+          diff report.md sample-report.md
