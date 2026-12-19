@@ -6,6 +6,8 @@ Most of the work in fine-tuning isn't the training run. It's getting the
 examples right, keeping the test honest, and knowing whether the new model is
 really better. `ftk` does those parts:
 
+![Six steps: ftk check, clean, split, train, answer and compare](assets/pipeline.svg)
+
 | Step        | Command       | What it does                                                                                 |
 | ----------- | ------------- | -------------------------------------------------------------------------------------------- |
 | 1. Check    | `ftk check`   | Format errors, duplicates, questions with conflicting answers, over-long examples, personal data |
@@ -160,6 +162,8 @@ The report gives the totals, the four piles, an exact McNemar test on the
 cases that changed (could the difference be luck?), results by group, every
 newly broken case in full, and a place to sign. **A higher total can hide a
 dangerous mistake: read every newly broken case before anyone approves.**
+
+![240 tickets as dots: 211 both right, 18 newly fixed, 3 newly broken, 8 both wrong. The tuned model scores 15 higher, but if one of the 3 broken answers names the wrong isolation step, it isn't released.](assets/four-piles.svg)
 
 ## The method
 

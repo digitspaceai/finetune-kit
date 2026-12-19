@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+  <title id="t">finetune-kit: six steps from raw examples to a decision</title>
+  <desc id="d">Six commands in order. ftk check finds format errors, duplicates, clashing answers and personal data. ftk clean removes emails, phones, ID and card numbers, and duplicates. ftk split makes test, check and train sets with no customer on two sides. ftk train trains a LoRA add-on and stops when the check set stops improving; it needs a GPU. ftk answer gets each model's answers to the locked test from any OpenAI-compatible API. ftk compare sorts them into four piles, tests whether the difference could be luck, and writes a report to sign.</desc>
+  <defs>
+    <style>
+      .sans { font-family: "Segoe UI", Inter, -apple-system, "Helvetica Neue", Arial, sans-serif; }
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; }
+      .ink { fill: #eaf4ee; }
+      .soft { fill: #b4c8bd; }
+      .acc { fill: #2fd699; }
+      .card { fill: #0f1d17; stroke: rgba(234,244,238,0.14); stroke-width: 1; }
+    </style>
+    <radialGradient id="glow" cx="1" cy="0" r="0.9">
+      <stop offset="0" stop-color="#00c380" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#00c380" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="340" rx="20" fill="#0a1410"/>
+  <rect width="1200" height="340" rx="20" fill="url(#glow)"/>
+
+  <text x="48" y="62" class="sans ink" font-size="26" font-weight="600">From raw examples to a decision you can sign</text>
+  <text x="48" y="90" class="sans soft" font-size="15">Every step but training runs on plain Python. Training needs one GPU.</text>
+
+  <!-- six cards: width 172, gap 14, from x = 48 -->
+  <g class="sans">
+    <rect x="48" y="122" width="172" height="176" rx="14" class="card"/>
+    <text x="68" y="152" class="mono acc" font-size="13">01</text>
+    <text x="68" y="180" class="mono ink" font-size="15" font-weight="600">ftk check</text>
+    <text x="68" y="206" class="soft" font-size="13">format errors,</text>
+    <text x="68" y="224" class="soft" font-size="13">duplicates, clashing</text>
+    <text x="68" y="242" class="soft" font-size="13">answers, personal data</text>
+    <text x="68" y="280" class="mono soft" font-size="11.5">→ a list to fix</text>
+
+    <rect x="234" y="122" width="172" height="176" rx="14" class="card"/>
+    <text x="254" y="152" class="mono acc" font-size="13">02</text>
+    <text x="254" y="180" class="mono ink" font-size="15" font-weight="600">ftk clean</text>
+    <text x="254" y="206" class="soft" font-size="13">emails, phones, IDs</text>
+    <text x="254" y="224" class="soft" font-size="13">and card numbers out;</text>
+    <text x="254" y="242" class="soft" font-size="13">duplicates gone</text>
+    <text x="254" y="280" class="mono soft" font-size="11.5">→ clean.jsonl</text>
+
+    <rect x="420" y="122" width="172" height="176" rx="14" class="card"/>
+    <text x="440" y="152" class="mono acc" font-size="13">03</text>
+    <text x="440" y="180" class="mono ink" font-size="15" font-weight="600">ftk split</text>
+    <text x="440" y="206" class="soft" font-size="13">test, check, train;</text>
+    <text x="440" y="224" class="soft" font-size="13">no customer on</text>
+    <text x="440" y="242" class="soft" font-size="13">two sides</text>
+    <text x="440" y="280" class="mono soft" font-size="11.5">→ a locked test</text>
+
+    <rect x="606" y="122" width="172" height="176" rx="14" class="card"/>
+    <text x="626" y="152" class="mono acc" font-size="13">04</text>
+    <rect x="712" y="139" width="46" height="18" rx="9" fill="none" stroke="#fbb315" stroke-opacity="0.75"/>
+    <text x="735" y="152" class="mono" font-size="10.5" fill="#fbd36b" text-anchor="middle">GPU</text>
+    <text x="626" y="180" class="mono ink" font-size="15" font-weight="600">ftk train</text>
+    <text x="626" y="206" class="soft" font-size="13">a LoRA add-on; stops</text>
+    <text x="626" y="224" class="soft" font-size="13">when the check set</text>
+    <text x="626" y="242" class="soft" font-size="13">stops improving</text>
+    <text x="626" y="280" class="mono soft" font-size="11.5">→ adapter/</text>
+
+    <rect x="792" y="122" width="172" height="176" rx="14" class="card"/>
+    <text x="812" y="152" class="mono acc" font-size="13">05</text>
+    <text x="812" y="180" class="mono ink" font-size="15" font-weight="600">ftk answer</text>
+    <text x="812" y="206" class="soft" font-size="13">each model answers</text>
+    <text x="812" y="224" class="soft" font-size="13">the locked test, from</text>
+    <text x="812" y="242" class="soft" font-size="13">any OpenAI-style API</text>
+    <text x="812" y="280" class="mono soft" font-size="11.5">→ answers.jsonl</text>
+
+    <rect x="978" y="122" width="174" height="176" rx="14" class="card" stroke="rgba(0,195,128,0.5)"/>
+    <text x="998" y="152" class="mono acc" font-size="13">06</text>
+    <text x="998" y="180" class="mono ink" font-size="15" font-weight="600">ftk compare</text>
+    <text x="998" y="206" class="soft" font-size="13">four piles, a test</text>
+    <text x="998" y="224" class="soft" font-size="13">for luck, and a</text>
+    <text x="998" y="242" class="soft" font-size="13">report to sign</text>
+    <text x="998" y="280" class="mono soft" font-size="11.5">→ report.md</text>
+  </g>
+
+  <!-- connectors in the gaps -->
+  <g fill="#3f6a59">
+    <path d="M222 204 l8 6 l-8 6 z"/>
+    <path d="M408 204 l8 6 l-8 6 z"/>
+    <path d="M594 204 l8 6 l-8 6 z"/>
+    <path d="M780 204 l8 6 l-8 6 z"/>
+    <path d="M966 204 l8 6 l-8 6 z"/>
+  </g>
+
+  <text x="48" y="324" class="mono soft" font-size="12.5">pip install git+https://github.com/digitspaceai/finetune-kit</text>
+  <text x="1152" y="324" class="sans ink" font-size="15" text-anchor="end"><tspan font-weight="300">Digit</tspan><tspan font-weight="700">Space</tspan></text>
+</svg>
