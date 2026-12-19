@@ -134,7 +134,8 @@ ftk answer splits/test.jsonl --base-url https://api.digitspace.ai/v1 \
 
 Any OpenAI-compatible API works. The key is read from `FTK_API_KEY`,
 `DIGITSPACE_API_KEY` or `OPENAI_API_KEY`. Answers are written as they arrive;
-run the same command again to fill in any that failed.
+run the same command again to fill in any that failed. `--extra-body` adds request
+fields, such as `'{"reasoning_effort": "low"}'` for a reasoning model.
 
 ### 6. Compare
 

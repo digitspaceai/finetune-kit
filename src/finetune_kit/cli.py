@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from pathlib import Path
 
@@ -84,6 +85,7 @@ def _answer(args: argparse.Namespace) -> int:
         temperature=args.temperature,
         max_tokens=args.max_tokens,
         system=Path(args.system).read_text(encoding="utf-8") if args.system else None,
+        extra_body=json.loads(args.extra_body) if args.extra_body else None,
     )
     print(f"{answered} answered, {failed} failed; written to {args.out}")
     if failed:
@@ -184,6 +186,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--max-tokens", type=int, default=1024)
     p.add_argument("--system", help="a file with the system prompt to use instead of the examples' own")
     p.add_argument("--no-key", action="store_true", help="send no API key (a local server)")
+    p.add_argument("--extra-body", help='more request fields as JSON, such as \'{"reasoning_effort": "low"}\'')
     p.set_defaults(run=_answer)
 
     p = commands.add_parser("blind", help="a sheet for people to grade without knowing which model is which")

@@ -39,10 +39,11 @@ def chat(
     max_tokens: int = 1024,
     timeout: float = 180,
     attempts: int = 4,
+    extra_body: dict[str, Any] | None = None,
 ) -> str:
-    body = json.dumps(
-        {"model": model, "messages": messages, "temperature": temperature, "max_tokens": max_tokens}
-    ).encode("utf-8")
+    payload = {"model": model, "messages": messages, "temperature": temperature, "max_tokens": max_tokens}
+    payload.update(extra_body or {})
+    body = json.dumps(payload).encode("utf-8")
     headers = {"Content-Type": "application/json"}
     if key:
         headers["Authorization"] = f"Bearer {key}"
@@ -89,6 +90,7 @@ def run(
     temperature: float = 0.0,
     max_tokens: int = 1024,
     system: str | None = None,
+    extra_body: dict[str, Any] | None = None,
     progress=print,
 ) -> tuple[int, int]:
     """Asks every example not yet answered in `out`. Returns (answered, failed)."""
@@ -108,7 +110,7 @@ def run(
             messages = [{"role": "system", "content": system}] + [m for m in messages if m["role"] != "system"]
         started = time.monotonic()
         try:
-            text = chat(base_url, model, messages, key, temperature, max_tokens)
+            text = chat(base_url, model, messages, key, temperature, max_tokens, extra_body=extra_body)
             return {"id": example.id, "model": model, "answer": text, "seconds": round(time.monotonic() - started, 2)}
         except RuntimeError as error:
             return {"id": example.id, "model": model, "error": str(error)}
